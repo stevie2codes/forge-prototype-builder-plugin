@@ -1,6 +1,6 @@
-# Forge Prototype Builder
+# Forge Prototyper
 
-A [Claude Code plugin](https://docs.anthropic.com/en/docs/claude-code) that automates prototyping Figma designs using the Forge design system.
+A [Claude Code skill](https://docs.anthropic.com/en/docs/claude-code) that automates prototyping Figma designs using the Forge design system.
 
 ## What it does
 
@@ -29,13 +29,13 @@ cp skills/forge-prototyper/SKILL.md ~/.claude/skills/forge-prototyper/SKILL.md
 Or clone this repo and copy it:
 
 ```bash
-git clone https://github.com/stevie2codes/forge-prototype-builder-plugin.git
-cp forge-prototype-builder-plugin/skills/forge-prototyper/SKILL.md ~/.claude/skills/forge-prototyper/SKILL.md
+git clone https://github.com/stevie2codes/forge-prototyper.git
+cp forge-prototyper/skills/forge-prototyper/SKILL.md ~/.claude/skills/forge-prototyper/SKILL.md
 ```
 
 ## Prerequisites
 
-This plugin works best with:
+This skill works best with:
 
 - **[Forge MCP server](https://www.npmjs.com/package/@tylertech/forge-mcp)** (`@tylertech/forge-mcp`) — Used for component lookup, API validation, design tokens, and icon search. The skill will still work without it, but component mapping will be less precise.
 - **Figma MCP server** — Required if you're prototyping from Figma URLs or frames.

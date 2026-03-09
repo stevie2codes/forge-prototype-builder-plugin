@@ -1,8 +1,0 @@
-{
-  "name": "forge-prototype-builder",
-  "description": "Prototype Figma designs using the Forge design system. Maps UI elements to Forge components, scaffolds working HTML or React prototypes, identifies design system gaps, and creates proposed components for the DS team to evaluate.",
-  "version": "1.0.0",
-  "author": {
-    "name": "Stephen Webb"
-  }
-}
