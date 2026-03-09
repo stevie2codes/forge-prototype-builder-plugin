@@ -16,14 +16,21 @@ The mapping step is the most valuable part — it validates your design against 
 
 ## Install
 
-```
-/plugin install your-org/forge-prototype-builder-plugin
+Copy the skill file into your Claude Code skills directory:
+
+```bash
+# Create the skills directory if it doesn't exist
+mkdir -p ~/.claude/skills/forge-prototyper
+
+# Copy the skill file
+cp skills/forge-prototyper/SKILL.md ~/.claude/skills/forge-prototyper/SKILL.md
 ```
 
-Or from a local path:
+Or clone this repo and copy it:
 
-```
-/plugin install /path/to/forge-prototype-builder-plugin
+```bash
+git clone https://github.com/stevie2codes/forge-prototype-builder-plugin.git
+cp forge-prototype-builder-plugin/skills/forge-prototyper/SKILL.md ~/.claude/skills/forge-prototyper/SKILL.md
 ```
 
 ## Prerequisites
@@ -55,7 +62,7 @@ The skill triggers automatically when you ask Claude Code to prototype, build, c
 You can also invoke it directly:
 
 ```
-/forge-prototype-builder:prototype-builder
+/forge-prototyper
 ```
 
 ## Output

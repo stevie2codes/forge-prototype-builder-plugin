@@ -1,5 +1,5 @@
 ---
-name: prototype-builder
+name: forge-prototyper
 description: Builds prototypes using the Forge design system with component mapping, scaffolding, validation, and gap-filling. Use this skill whenever the user asks to prototype, build, create, or implement any UI — whether from a Figma design, a verbal description, or a screenshot. Also triggers when the user mentions "prototype", "build a page", "create a component", "make a form", "dashboard", "layout", or shares a Figma URL for implementation. Covers the full workflow from Forge component lookup through proposed component creation and post-build audit. Use it even for small prototyping requests — the component mapping step alone catches design system misuse early.
 ---
 
